@@ -47,7 +47,7 @@ All 26 screenshots can be regenerated with `py capture_screenshots.py` (Playwrig
 ## Features
 
 ### Customers
-- Browse and search the marketplace
+- Browse and search the marketplaces
 - Open a business page with services, reviews, gallery, and weekly hours
 - Book a specific service at a specific time
 - Cancel, reschedule, and review completed appointments
